@@ -6,12 +6,12 @@
     "dev": "wrangler dev --config ../wrangler.jsonc"
   },
   "devDependencies": {
-    "typescript": "^5.5.2"
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "cannon-es": "^0.20.0",
     "common": "workspace:*",
-    "hono": "^4.7.6",
-    "game": "workspace:*"
+    "game": "workspace:*",
+    "hono": "^4.13.26"
   }
 }
